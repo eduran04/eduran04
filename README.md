@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://elizandroduran.com"><img src="https://img.shields.io/badge/Portfolio-1E1E1C?style=for-the-badge&logo=safari&logoColor=D8CBB3" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.credly.com/badges/92edf945-7aee-4b51-9568-b93750e9ca9f/public_url"><img src="https://img.shields.io/badge/CompTIA-Security%2B-2A6F6B?style=for-the-badge&labelColor=1E1E1C" alt="CompTIA Security+" /></a>
+  <a href="https://elizandroduran.com"><img src="https://img.shields.io/badge/Portfolio-1E1E1C?style=for-the-badge&logo=safari&logoColor=D8CBB3" alt="Portfolio"
 </p>
 
 ## About
