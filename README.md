@@ -14,7 +14,7 @@
 ## About
 
 - Computer Science student focused on Embedded Security and Software Engineering
-- Currently learning **Rust**
+- I'm currently learning **Rust**
 
 ## Tech Stack
 
